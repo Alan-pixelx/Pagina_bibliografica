@@ -1,0 +1,192 @@
+:root {
+    --color-fondo: rgb(56, 97, 52);
+    --color-encabezado: rgb(22, 160, 133);
+    --color-acento: rgb(156, 100, 12);
+    --color-texto: whitesmoke;
+    --color-tabla: whitesmoke;
+    --color-texto-oscuro: #1a1a1a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    font-family: Arial, Helvetica, sans-serif;
+    min-height: 100vh; /* Unidad vh */
+}
+
+/* Encabezado */
+.encabezado-principal {
+    background-color: var(--color-encabezado);
+    width: 100%; /* Unidad % */
+    min-height: 3.5rem; /* Unidad rem */
+    padding: 0.75rem 1rem;
+    text-align: center;
+}
+
+.encabezado-principal h1 {
+    font-size: clamp(1.2rem, 2.5vw, 2rem); /* Unidad vw y rem */
+    letter-spacing: 0.12em; /* Propiedad nueva #1: letter-spacing + unidad em */
+}
+
+.divisor {
+    border: none;
+    height: 2px; /* Unidad px */
+    background-color: var(--color-texto);
+}
+
+/* Navegación con transición */
+.barra-navegacion {
+    background-color: var(--color-acento);
+    padding: 0.7rem 1rem;
+    text-align: center;
+}
+
+.barra-navegacion a {
+    color: var(--color-texto);
+    text-decoration: none;
+    margin: 0 1em; /* Unidad em */
+    font-weight: bold;
+    display: inline-block;
+    padding: 0.25rem 0.5rem;
+    outline: 2px solid transparent; /* Propiedad nueva #2: outline */
+    outline-offset: 3px; /* Propiedad nueva #3: outline-offset */
+    transition: transform 0.3s ease, outline-color 0.3s ease, color 0.3s ease;
+    /* Propiedades nuevas #4, #5, #6: transition, transition-duration, transition-timing-function */
+}
+
+.barra-navegacion a:hover {
+    transform: translateY(-2px); /* Propiedad nueva #7: transform */
+    outline-color: var(--color-texto);
+}
+
+/* Sección de inicio y tabla */
+.seccion-inicio {
+    padding: 1.5rem 4vw; /* Unidades rem y vw */
+    text-align: center;
+}
+
+.seccion-inicio h2 {
+    font-size: 1.85rem;
+    margin-bottom: 0.5rem;
+}
+
+.intro-texto {
+    font-size: 1.1rem;
+    margin-bottom: 1.25rem;
+}
+
+.tabla-perfil {
+    background-color: var(--color-tabla);
+    color: var(--color-texto-oscuro);
+    width: 65%; /* Unidad % */
+    max-width: 800px;
+    border-collapse: collapse;
+    margin: 0 auto;
+}
+
+.tabla-perfil th,
+.tabla-perfil td {
+    border: 1px solid #333333;
+    padding: 0.75rem;
+    vertical-align: middle;
+}
+
+.tarjeta-foto img {
+    width: 165px;
+    height: 210px;
+    object-fit: cover; /* Propiedad nueva #8: object-fit */
+    display: block;
+    margin: 0 auto 0.4rem auto;
+}
+
+/* Secciones biográficas */
+.titulo-seccion {
+    background-color: var(--color-acento);
+    color: var(--color-texto);
+    padding: 0.7rem 1rem;
+    font-size: 1.4rem;
+}
+
+.texto-biografia,
+.texto-habilidades {
+    text-align: justify;
+    font-size: 1.1rem;
+    line-height: 1.65; /* Propiedad nueva #9: line-height */
+    padding: 0.9rem 4vw 0 4vw;
+}
+
+.subtitulo-habilidades {
+    font-size: 1.25rem;
+    padding: 1rem 4vw 0 4vw;
+}
+
+.acordeon-habilidades {
+    padding: 0.75rem 4vw;
+    font-size: 1.05rem;
+}
+
+.acordeon-habilidades ul,
+.lista-pasatiempos {
+    padding: 0.5rem 4vw 0.5rem 6vw;
+    font-size: 1.05rem;
+    line-height: 1.6;
+}
+
+/* Galerías de habilidades y pasatiempos */
+.galeria-iconos,
+.galeria-pasatiempos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    padding: 1.25rem 4vw 2rem 4vw;
+}
+
+.galeria-iconos img {
+    width: 120px;
+    aspect-ratio: 1 / 1; /* Propiedad nueva #10: aspect-ratio */
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.galeria-pasatiempos img {
+    width: 200px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.galeria-iconos img:hover,
+.galeria-pasatiempos img:hover {
+    transform: scale(1.06);
+}
+
+/* Contacto */
+.fila-contacto {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 2rem;
+    padding: 1.25rem 4vw 2rem 4vw;
+    background-color: rgba(0, 0, 0, 0.15);
+    backdrop-filter: blur(4px); /* Propiedad extra útil sobre fondo semitransparente */
+}
+
+.item-contacto {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    font-size: 1.15rem;
+}
+
+.item-contacto img {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}

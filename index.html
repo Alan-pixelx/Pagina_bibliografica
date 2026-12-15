@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="/img/icono.png">
+    <link rel="stylesheet" href="css/styles.css">
+    <title>Mi Página Web Personal</title>
+</head>
+<body>
+    <!-- Título -->
+    <header class="encabezado-principal">
+        <h1>MI PÁGINA WEB PERSONAL</h1>
+    </header>
+
+    <hr class="divisor">
+
+    <!-- Barra de navegación -->
+    <nav class="barra-navegacion">
+        <a href="#inicio">Inicio</a>
+        <a href="#sobre_mi">Sobre Mi</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#pasatiempos">Pasatiempos</a>
+        <a href="#contacto">Contacto</a>
+    </nav>
+
+    <!-- Inicio -->
+    <section id="inicio" class="seccion-inicio">
+        <h2>Bienvenido a mi página web</h2>
+        <p class="intro-texto">Aquí encontrarás información sobre mí, mis habilidades y mis pasatiempos.</p>
+
+        <table class="tabla-perfil">
+            <thead>
+                <tr>
+                    <th>Foto</th>
+                    <th>Nombre Completo</th>
+                    <th>Edad</th>
+                    <th>Ciudad</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>
+                        <figure class="tarjeta-foto">
+                            <img src="/img/alan.jpeg" alt="Foto de Alan Jhair Arequipa Guayta">
+                            <figcaption>Estudiante de Desarrollo de Software</figcaption>
+                        </figure>
+                    </td>
+                    <td>Alan Jhair Arequipa Guayta</td>
+                    <td>20 años</td>
+                    <td>Quito</td>
+                </tr>
+            </tbody>
+        </table>
+    </section>
+
+    <!-- Sobre Mi -->
+    <section id="sobre_mi" class="bloque-seccion">
+        <hr class="divisor">
+        <h2 class="titulo-seccion">Sobre Mi</h2>
+        <p class="texto-biografia">Yo soy Alan y vivo en Quito, Ecuador. Actualmente estudio la Tecnología en Desarrollo de Software en la Pontificia Universidad Católica del Ecuador, es una carrera que me apasiona y en la que quiero especializarme. Escogi esta carrera porque me interesa crear soluciones tecnológicas que mejoren la vida de las personas, ademas, me gusta la programación ya que me permite expresar mi creatividad y resolver problemas de manera eficiente. Mi motivación hacia esta carrera tecnológica surgio desde que empece el bachillerato, conoci todo lo que abarca a la informática y gracias a esos conocimientos supe que era la carrera que deseaba seguir. Gracias al apoyo y al esfuerzo de mis padres que han dedicado hacia mi estoy estudiando y desarrollando mis habilidades en esta área.</p>
+        <p class="texto-biografia">Soy una persona introvertida, pero con buenos valores soy muy honesto, amable, divertido con las personas que se han ganado mi confianza, pero sobre todo una persona curiosa que siempre busca aprender algo nuevo cada día y más si es relacionado con la tecnología. Tengo muchas metas y objetivos que quiero alcanzar en mi vida personal como profesional, ya sea dando siempre mi mayor esfuerzo y ver que se cumplan poco a poco.</p>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades" class="bloque-seccion">
+        <hr class="divisor">
+        <h2 class="titulo-seccion">Mis Habilidades</h2>
+        <h3 class="subtitulo-habilidades">Habilidades Técnicas</h3>
+        <p class="texto-habilidades">Las habilidades técnicas que poseo, las he desarrollado a lo largo de mi formación académica:</p>
+
+        <details class="acordeon-habilidades">
+            <summary>Ver habilidades técnicas</summary>
+            <ul>
+                <li>Programación en lenguajes como Python, Java y C++</li>
+                <li>Desarrollo web con HTML, CSS y JavaScript</li>
+                <li>Base de datos y SQL</li>
+                <li>Conexión a bases de datos</li>
+            </ul>
+        </details>
+
+        <div class="galeria-iconos">
+            <img src="/img/python.webp" alt="Logo de Python">
+            <img src="/img/java.png" alt="Logo de Java">
+            <img src="/img/c.webp" alt="Logo de C y C++">
+            <img src="/img/html.webp" alt="Logo de HTML">
+            <img src="/img/css.webp" alt="Logo de CSS">
+            <img src="/img/javascript.webp" alt="Logo de JavaScript">
+            <img src="/img/sql.svg" alt="Logo de SQL">
+        </div>
+    </section>
+
+    <!-- Pasatiempos -->
+    <section id="pasatiempos" class="bloque-seccion">
+        <hr class="divisor">
+        <h2 class="titulo-seccion">Mis Pasatiempos</h2>
+        <p class="texto-habilidades">En mi tiempo libre, disfruto de diversas actividades que me permiten relajarme y disfrutar de la vida:</p>
+        <ul class="lista-pasatiempos">
+            <li>Salir con mi familia y amigos</li>
+            <li>Jugar videojuegos de cualquier género</li>
+            <li>Practico deportes como fútbol</li>
+            <li>Escuchar música ya sea de cualquier género</li>
+            <li>Ver series y películas de acción, comedia y miedo</li>
+            <li>Dibujar</li>
+        </ul>
+
+        <div class="galeria-pasatiempos">
+            <img src="/img/videojuegos.jpg" alt="Videojuegos">
+            <img src="/img/futbol.jpg" alt="Fútbol">
+            <img src="/img/musica.webp" alt="Música">
+            <img src="/img/netflix.jpg" alt="Series y películas">
+            <img src="/img/dibujo.jpg" alt="Dibujo">
+        </div>
+    </section>
+
+    <!-- Contactos -->
+    <footer id="contacto" class="bloque-seccion">
+        <hr class="divisor">
+        <h2 class="titulo-seccion">Contacto</h2>
+        <div class="fila-contacto">
+            <div class="item-contacto">
+                <img src="/img/ig.svg" alt="Icono de Instagram">
+                <p>Instagram: @4l_.an</p>
+            </div>
+            <div class="item-contacto">
+                <img src="/img/outlook.webp" alt="Icono de Outlook">
+                <p>Outlook: ajarequipag@puce.edu.ec</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
