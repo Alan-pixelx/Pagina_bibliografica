@@ -1,7 +1,8 @@
 :root {
-    --color-fondo: rgb(56, 97, 52);
+    --color-fondo: #123B36;
     --color-encabezado: rgb(22, 160, 133);
-    --color-acento: rgb(156, 100, 12);
+    --color-1: #3E8E7E;
+    --color-2: #A9CDB8;
     --color-texto: whitesmoke;
     --color-tabla: whitesmoke;
     --color-texto-oscuro: #1a1a1a;
@@ -16,7 +17,7 @@
 body {
     background-color: var(--color-fondo);
     color: var(--color-texto);
-    font-family: Arial, Helvetica, sans-serif;
+    font-family: times, "Times New Roman", serif;
     min-height: 100vh; /* Unidad vh */
 }
 
@@ -42,9 +43,15 @@ body {
 
 /* Navegación con transición */
 .barra-navegacion {
-    background-color: var(--color-acento);
-    padding: 0.7rem 1rem;
+    background: linear-gradient(135deg, #3E8E7E, #A9CDB8);
+    padding: 0.9rem 1rem;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.2rem;
+    margin: 0 auto 25px auto;
+    max-width: 2200px;
 }
 
 .barra-navegacion a {
@@ -107,7 +114,7 @@ body {
 
 /* Secciones biográficas */
 .titulo-seccion {
-    background-color: var(--color-acento);
+    background: linear-gradient(135deg, #3E8E7E, #A9CDB8);
     color: var(--color-texto);
     padding: 0.7rem 1rem;
     font-size: 1.4rem;
