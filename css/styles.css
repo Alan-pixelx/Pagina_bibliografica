@@ -1,8 +1,8 @@
 :root {
-    --color-fondo: #123B36;
-    --color-encabezado: rgb(22, 160, 133);
-    --color-1: #3E8E7E;
-    --color-2: #A9CDB8;
+    --color-fondo: #607938;
+    --color-encabezado: #287A74;
+    --color-1: #85C79A;
+    --color-2: #EDF7BD;
     --color-texto: whitesmoke;
     --color-tabla: whitesmoke;
     --color-texto-oscuro: #1a1a1a;
@@ -64,7 +64,7 @@ body {
     outline: 2px solid transparent; /* Propiedad nueva #2: outline */
     outline-offset: 3px; /* Propiedad nueva #3: outline-offset */
     transition: transform 0.3s ease, outline-color 0.3s ease, color 0.3s ease;
-    /* Propiedades nuevas #4, #5, #6: transition, transition-duration, transition-timing-function */
+    /* Propiedades nuevas #4: transition, #5; transition-duration, #6: transition-timing-function  */
 }
 
 .barra-navegacion a:hover {
@@ -74,7 +74,7 @@ body {
 
 /* Sección de inicio y tabla */
 .seccion-inicio {
-    padding: 1.5rem 4vw; /* Unidades rem y vw */
+    padding: 0.9rem 4vw; /* Unidades rem y vw */
     text-align: center;
 }
 
@@ -85,7 +85,7 @@ body {
 
 .intro-texto {
     font-size: 1.1rem;
-    margin-bottom: 1.25rem;
+    margin-bottom: 1.30rem;
 }
 
 .tabla-perfil {
@@ -125,7 +125,7 @@ body {
     text-align: justify;
     font-size: 1.1rem;
     line-height: 1.65; /* Propiedad nueva #9: line-height */
-    padding: 0.9rem 4vw 0 4vw;
+    padding: 0.9rem 4vw 0.7rem 4vw ;
 }
 
 .subtitulo-habilidades {
@@ -180,8 +180,7 @@ body {
     flex-wrap: wrap;
     align-items: center;
     gap: 2rem;
-    padding: 1.25rem 4vw 2rem 4vw;
-    background-color: rgba(0, 0, 0, 0.15);
+    padding: 1rem 2vw 1rem 1vw;
     backdrop-filter: blur(4px); /* Propiedad extra útil sobre fondo semitransparente */
 }
 
